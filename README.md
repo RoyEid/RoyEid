@@ -1,181 +1,104 @@
-<h1 align="center">Hi there 👋, I'm Roy!</h1>
+<h1 align="center">Roy Eid</h1>
 
-<h3 align="center">
-  Full-Stack Web Developer focused on scalable MERN applications, clean APIs, responsive interfaces, and production-ready web platforms.
-</h3>
+<p align="center"><b>Embedded firmware in C and C++ on STM32 and ESP32. Full-stack web apps with React and Node.js.</b></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RoyEid&style=flat-square&color=0A66C2" alt="Profile views"/>
+  <a href="https://linkedin.com/in/royeid02"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTExNiAzSDEyYTguOTEgOC45MSAwIDAwLTkgOC44djEwNC40MmE4LjkxIDguOTEgMCAwMDkgOC43OGgxMDRhOC45MyA4LjkzIDAgMDA5LTguODFWMTEuNzdBOC45MyA4LjkzIDAgMDAxMTYgM3pNMzkuMTcgMTA3SDIxLjA2VjQ4LjczaDE4LjExem0tOS02Ni4yMWExMC41IDEwLjUgMCAxMTEwLjQ5LTEwLjUgMTAuNSAxMC41IDAgMDEtMTAuNTQgMTAuNDh6TTEwNyAxMDdIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M1Y0OC43M2gxNy4zNnY4aC4yNGMyLjQyLTQuNTggOC4zMi05LjQxIDE3LjEzLTkuNDFDMTAzLjYgNDcuMjggMTA3IDU5LjM1IDEwNyA3NXoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
+  <a href="mailto:roy.eid02@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/royeid02">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:roy.eid02@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
+## About me
 
----
+- Master's student in Computer and Communications Engineering at the Lebanese International University (LIU), Beirut, Lebanon, since October 2026.
+- BSc in Computer Engineering, LIU, 2023 to 2026.
+- My goal is to work as a firmware engineer. Start with MachineGuard below.
 
-## 💡 About Me
+## Featured projects
 
-I build full-stack web applications with a focus on clarity, maintainability, and production readiness.
+### MachineGuard
 
-- Work mainly with **React**, **Node.js**, **Express**, **MongoDB**, and **Java**
-- Design REST APIs, authentication flows, and role-based access patterns
-- Build responsive interfaces and real-time features for practical user workflows
-- Deploy full-stack projects using Vercel, Render, MongoDB Atlas, and Docker workflows
-- Care about clean structure, readable code, and long-term maintainability
+Protects a DC motor: it watches vibration, current, voltage and temperature, and stops the motor when a value is critical or a sensor is lost.
 
----
+- Runs on the dual-core STM32H755 (NUCLEO-H755ZI-Q). The Cortex-M4 reads the sensors. The Cortex-M7 runs a state machine and controls the motor.
+- FreeRTOS on both cores. The cores exchange data through shared memory.
+- Team project of 3 students, still in development.
 
-## 🎯 Current Focus
+**Tech:** C, FreeRTOS, STM32 HAL, I2C, UART, ADC, PWM<br>
+**Link:** [Repository](https://github.com/RoyEid/MachineGuard)
 
-- Building production-ready **MERN stack** applications
-- Improving backend architecture and REST API design
-- Working with Docker, deployment workflows, and scalable full-stack projects
-- Writing clean, maintainable, and well-structured code
+<img src="https://raw.githubusercontent.com/RoyEid/MachineGuard/main/docs/machineguard-prototype.jpg" width="480" alt="MachineGuard prototype: the NUCLEO board with the motor, sensors, OLED display and LEDs on two breadboards">
 
----
+### IoT Smart Water Pump Management System
 
-## 📚 Currently Learning
+Fills the upper water tank automatically from the lower tank, with a live web dashboard.
 
-- Advanced React patterns
-- System design basics
-- Scalable Node.js backend architecture
-- Docker and deployment workflows
+- ESP32-S3 firmware in C++ reads the water level of both tanks, the water flow and the power source.
+- The firmware stops the pump before the upper tank overflows or the pump runs dry.
+- BSc senior project, team of 2 students.
 
----
+**Tech:** ESP32-S3, C++, React, Node.js, Express, MongoDB, Socket.IO<br>
+**Link:** [Repository](https://github.com/RoyEid/smart-water-management)
 
-## 🛠 Tech Stack
+### TaskFlow Pro
 
-<div align="center">
-  <table align="center">
-    <tr>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" alt="JavaScript"/><br/>JavaScript
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" alt="React"/><br/>React
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" alt="Node.js"/><br/>Node.js
-      </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=express" width="48" alt="Express"/><br/>Express
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" alt="MongoDB"/><br/>MongoDB
-      </td>
-    </tr>
-  </table>
-  <table align="center">
-    <tr>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" alt="MongoDB Atlas"/><br/>MongoDB Atlas
-      </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS"/><br/>Tailwind CSS
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" alt="Java"/><br/>Java
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" alt="MySQL"/><br/>MySQL
-      </td>
-    </tr>
-  </table>
-  <table align="center">
-    <tr>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" alt="HTML5"/><br/>HTML5
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" alt="CSS3"/><br/>CSS3
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="48" alt="Bootstrap"/><br/>Bootstrap
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" alt="Git"/><br/>Git
-      </td>
-    </tr>
-  </table>
-  <table align="center">
-    <tr>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/><br/>GitHub
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" alt="Docker"/><br/>Docker
-      </td>
-      <td align="center" width="110">
-        <img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel"/><br/>Vercel
-      </td>
-      <td align="center" width="110">
-        <img src="https://cdn.simpleicons.org/render/46E3B7" width="48" alt="Render"/><br/>Render
-      </td>
-    </tr>
-  </table>
-</div>
+Project management and client portal for a team and its clients.
 
----
+- Kanban board, real-time team chat, client approvals and PDF export.
+- 4 user roles, and login with Google or GitHub.
 
-## 🚀 Featured Projects
+**Tech:** React, Tailwind CSS, Node.js, Express, MongoDB, Socket.IO, Docker<br>
+**Links:** [Live demo](https://task-flow-pro-project-management-cl.vercel.app) · [Repository](https://github.com/RoyEid/taskflow-pro-saas)
 
-### 🚀 TaskFlow Pro - Project Management & Client Portal SaaS
+### MediCare
 
-Production-ready MERN SaaS application for managing workspaces, clients, projects, tasks, team communication, notifications, email workflows, and AI-powered guidance.
+Doctor appointment booking with 3 roles: patient, doctor and admin.
 
-<p>
-  <a href="https://task-flow-pro-project-management-cl.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="TaskFlow Pro Live Demo"/>
-  </a>
-  <a href="https://github.com/RoyEid/taskflow-pro-saas">
-    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="TaskFlow Pro Repository"/>
-  </a>
-</p>
+- Patients book 30-minute slots. Doctors approve, reject or reschedule them.
+- Email verification for new accounts, and charts for the admin.
 
-**Highlights**
+**Tech:** React, Tailwind CSS, Node.js, Express, MongoDB, JWT<br>
+**Links:** [Live demo](https://doctor-appointment-mern-nu.vercel.app) · [Repository](https://github.com/RoyEid/doctor-appointment-mern)
 
-- Workspace, client, project, and task management
-- JWT authentication with Google and GitHub OAuth
-- Email verification, password reset, support, and feedback workflows
-- Real-time team chat and notification flows
-- Dashboard summaries, PDF export support, and guidance-focused AI assistant
-- Docker Compose support for local development
-- Deployed with Vercel, Render, and MongoDB Atlas
+## More projects
 
-**Tech Stack:** React, Tailwind CSS, Node.js, Express, MongoDB, Socket.IO, JWT, OAuth, Docker, Vercel, Render
+[eCommerce](https://github.com/RoyEid/eCommerce) (PHP, MySQL) · [Airline Management System](https://github.com/RoyEid/Airline-Management-System) (Java, MySQL)
 
----
+## Skills
 
-### 🏥 Doctor Appointment MERN App
+**Embedded**<br>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32">
+<img src="https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square" alt="FreeRTOS">
+<img src="https://img.shields.io/badge/ESP32_(C%2B%2B)-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32 (C++)">
+<img src="https://img.shields.io/badge/I2C-555555?style=flat-square" alt="I2C">
+<img src="https://img.shields.io/badge/UART-555555?style=flat-square" alt="UART">
+<img src="https://img.shields.io/badge/ADC-555555?style=flat-square" alt="ADC">
+<img src="https://img.shields.io/badge/PWM-555555?style=flat-square" alt="PWM">
+<img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32CubeIDE">
 
-Full-stack doctor appointment booking platform with authentication, role-based access, appointment workflows, and admin management features.
+**Web**<br>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
 
-<p>
-  <a href="https://doctor-appointment-mern-nu.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Doctor Appointment Live Demo"/>
-  </a>
-  <a href="https://github.com/RoyEid/doctor-appointment-mern">
-    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Doctor Appointment Repository"/>
-  </a>
-</p>
+**Other**<br>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render">
 
-**Highlights**
+## Working on now
 
-- JWT authentication
-- Role-based access for admin and users
-- Appointment CRUD workflows
-- Doctor and department management
-
-**Tech Stack:** React, Node.js, Express, MongoDB, JWT
-
----
-
-<p align="center">
-  <strong>Always building, learning, and improving full-stack applications.</strong>
-</p>
+- Testing the MachineGuard protections on the real board.
+- Learning more about FreeRTOS and dual-core programming.
